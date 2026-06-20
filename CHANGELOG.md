@@ -1,5 +1,19 @@
 # Changelog
 
+## [5.43.0](https://github.com/diplodoc-platform/cli/compare/v5.42.2...v5.43.0) (2026-06-05)
+
+
+### Features
+
+* added notifications in crawler manifest ([#1984](https://github.com/diplodoc-platform/cli/issues/1984)) ([dd64f96](https://github.com/diplodoc-platform/cli/commit/dd64f9674b71d4351820a622a7d71c18e3ae6f81))
+
+## [5.42.2](https://github.com/diplodoc-platform/cli/compare/v5.42.1...v5.42.2) (2026-06-05)
+
+
+### Bug Fixes
+
+* dir "constructor" not in build manifest ([e1501d3](https://github.com/diplodoc-platform/cli/commit/e1501d348995595b28b023cfd7702233de9aae97))
+
 ## [5.42.1](https://github.com/diplodoc-platform/cli/compare/v5.42.0...v5.42.1) (2026-06-04)
 
 
